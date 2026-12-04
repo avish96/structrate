@@ -109,7 +109,7 @@ layout(layout_matrix, widths = widths, heights = heights)
 
 # Define outer margins, which affect space around the entire plot area
 par(oma = c(1, 1, 1, 1))  # No additional outer margins
-par(pty = 's')
+par(pty = 's') #par(pty = 'm') wider
 par(mfrow = c(2, 2))
 par(font.axis = 2, font.lab = 2)
 par(cex.lab = 1.1, cex.main = 1.3) # axes

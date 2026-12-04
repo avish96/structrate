@@ -15,6 +15,9 @@ stopifnot(packageVersion("treedater")>="1.0.2")
 stopifnot(packageVersion("castor")>="1.8.3")
 stopifnot(packageVersion("phytools")>="2.3.0")
 
+# Set to script directory
+setwd(dirname(rstudioapi::getSourceEditorContext()$path))
+
 source('../../scripts/sim_funcs.R')
 
 # Set to script directory

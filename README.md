@@ -14,7 +14,7 @@
 
 ---
 
-This repository contains all simulation and empirical workflows and coding scripts used in this manuscript in review. Empirical analysis datasets are also housed in this repository. 
+This repository contains all simulation and empirical workflows and coding scripts used in this manuscript in revision. Empirical analysis datasets are also housed in this repository. 
 
 Simulation output files are uploaded on Zenodo, and available upon request. Upon acceptance of this manuscript, they will be publicly published.
 
@@ -85,7 +85,7 @@ For example (in directory of script, with files in same directory):
 
 If you implement our method in your work, please cite:
 
-- Subramanian A, Lauring AS, King AA, Smith SA. A nonparametric approach for detecting substitution-rate heterogeneity in viral phylogenies. _In review_.
+- Subramanian A, Lauring AS, King AA, Smith SA. A nonparametric approach for detecting substitution-rate heterogeneity in viral phylogenies. _In revision_.
 
 Please include citations to the associated dependencies as well, depending on the test statistics used.
 
